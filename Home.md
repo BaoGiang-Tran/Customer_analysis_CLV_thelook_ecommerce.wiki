@@ -1,0 +1,1 @@
+Welcome to the Customer_analysis_CLV_thelook_ecommerce wiki!
